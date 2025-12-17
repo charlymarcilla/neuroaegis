@@ -1,0 +1,29 @@
+# Node
+node_modules/
+
+# Coverage
+coverage/
+**/coverage/
+
+# Vite
+dist/
+
+# Turbo
+.turbo/
+
+# Editor
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Others
+.env
+.env.*
